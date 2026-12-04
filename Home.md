@@ -59,7 +59,7 @@ A lista completa de equipamentos de rede e o orçamento estão em [`docs/bom.md`
 
 ## 6. Vídeo Demonstrativo
 
-Assista abaixo à demonstração prática do funcionamento do **Solist**, apresentando a proposta pedagógica, a arquitetura em execução no Ubuntu e o teste em tempo real:
+Assista abaixo à demonstração prática do funcionamento do **Solist**, ensinando como jogar:
 
-> 🎬 **Link do Vídeo:** [https://www.youtube.com/watch?v=iFnnha_K68s](https://www.youtube.com/watch?v=iFnnha_K68s) *(YouTube, não listado)*  
+> 🎬 **Link do Vídeo:** [https://youtu.be/YsS2dEhczJ0](https://youtu.be/YsS2dEhczJ0) *(YouTube, não listado)*  
 > *(Duração aproximada: 5 minutos — Apresentação: Beatriz Oliveira Eduão)*
